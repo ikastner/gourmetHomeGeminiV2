@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-navy-900: #0A192F;
+  --color-navy-800: #112240;
+  --color-navy-700: #1B2A41;
+  --color-emerald-500: #10B981;
+  --color-emerald-600: #059669;
+  --color-emerald-700: #047857;
+  --color-coolgrey-50: #F8FAFC;
+  --color-coolgrey-100: #F1F5F9;
+  --color-coolgrey-200: #E2E8F0;
+  --color-coolgrey-300: #CBD5E1;
+  --color-coolgrey-400: #94A3B8;
+  --color-coolgrey-500: #64748B;
+  --color-coolgrey-600: #475569;
+  --color-coolgrey-700: #334155;
+  --color-coolgrey-800: #1E293B;
+  --color-coolgrey-900: #0F172A;
+  --font-sans: var(--font-outfit), sans-serif;
+}
+
+@utility bg-navy-pattern {
+  background-color: #0A192F;
+  background-image: radial-gradient(#112240 1px, transparent 1px);
+  background-size: 20px 20px;
+}
